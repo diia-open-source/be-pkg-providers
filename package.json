@@ -1,6 +1,6 @@
 {
     "name": "@diia-inhouse/providers",
-    "version": "2.6.115",
+    "version": "2.6.116",
     "description": "common providers",
     "license": null,
     "author": "diia-team",
@@ -31,7 +31,7 @@
         "test:watch": "vitest watch"
     },
     "dependencies": {
-        "@diia-inhouse/diia-logger": "4.7.70",
+        "@diia-inhouse/diia-logger": "4.7.71",
         "@diia-inhouse/diia-queue": "14.5.0",
         "@diia-inhouse/errors": "2.3.53",
         "@diia-inhouse/types": "14.16.0",
